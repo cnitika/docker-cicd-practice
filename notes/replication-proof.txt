@@ -1,0 +1,13 @@
+Replication check, Mon Nov 30 13:17:30 IST 2026
+ pg_is_in_recovery 
+-------------------
+ t
+(1 row)
+
+ client_addr |   state   | sync_state 
+-------------+-----------+------------
+ ::1         | streaming | async
+(1 row)
+
+psql: error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "appuser"
+psql: error: connection to server at "localhost" (::1), port 5433 failed: FATAL:  password authentication failed for user "appuser"
